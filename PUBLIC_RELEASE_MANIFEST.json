@@ -1,0 +1,50 @@
+{
+  "tool": "PowerToysRun-EjectDrive",
+  "mode": "source-public",
+  "public_target": {
+    "repo": "NathanOtano/PowerToysRun-EjectDrive",
+    "visibility": "public",
+    "tag": "v0.1.0"
+  },
+  "export": {
+    "method": "allowlist",
+    "excluded_classes": [
+      "private history",
+      "local settings",
+      "runtime state",
+      "build folders",
+      "debug symbols"
+    ]
+  },
+  "checks": [
+    {
+      "name": "source-build",
+      "status": "pass",
+      "evidence": "dotnet build PowerToys_Run_Eject.slnx -c Release"
+    },
+    {
+      "name": "smoke",
+      "status": "pass",
+      "evidence": "dotnet run --project tools/EjectPluginSmoke -- --query F"
+    },
+    {
+      "name": "public-release-safety",
+      "status": "pass",
+      "evidence": "PUBLIC_RELEASE_SAFETY_REPORT.json"
+    },
+    {
+      "name": "debug-symbol-reference",
+      "status": "accepted_warning",
+      "evidence": "README documents excluding .pdb files from release assets."
+    }
+  ],
+  "assets": [
+    {
+      "name": "PowerToysRun-EjectDrive-0.1.0.zip",
+      "sha256_file": "dist/SHA256SUMS.txt"
+    }
+  ],
+  "approved_by": "Nathan",
+  "approved_at": "2026-05-25"
+}
+

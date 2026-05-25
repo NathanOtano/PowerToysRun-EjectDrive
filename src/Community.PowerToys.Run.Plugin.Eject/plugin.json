@@ -1,0 +1,13 @@
+{
+  "ID": "A8C1D38E503C4C9198486E352D94D70B",
+  "ActionKeyword": "eject",
+  "Disabled": false,
+  "IsGlobal": false,
+  "Name": "Eject Drive",
+  "Author": "NathanOtano",
+  "Version": "0.1.0",
+  "Language": "csharp",
+  "ExecuteFileName": "Community.PowerToys.Run.Plugin.Eject.dll",
+  "IcoPathDark": "Images\\Eject.dark.png",
+  "IcoPathLight": "Images\\Eject.light.png"
+}

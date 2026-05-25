@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Community.PowerToys.Run.Plugin.Eject/Community.PowerToys.Run.Plugin.Eject.csproj" />
+  </Folder>
+  <Folder Name="/tools/">
+    <Project Path="tools/EjectPluginSmoke/EjectPluginSmoke.csproj" />
+  </Folder>
+</Solution>
